@@ -21,7 +21,7 @@ namespace Week2Practices
             Balance += amount;
         }
 
-        public void withdraw(decimal amount)
+        public void Withdraw(decimal amount)
         {
             if (amount <= 0)
             {
